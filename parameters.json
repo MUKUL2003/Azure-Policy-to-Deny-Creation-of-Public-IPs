@@ -1,0 +1,36 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "policyDisplayName": {
+      "value": "Deny-PublicIP-Creation"
+    },
+    "policyDescription": {
+      "value": "Denies the creation of Public IP addresses to enforce network security and prevent direct internet exposure of Azure resources."
+    },
+    "policyCategory": {
+      "value": "Network"
+    },
+    "policyEffect": {
+      "value": "Deny"
+    },
+    "policyType": {
+      "value": "Custom"
+    },
+    "policyMode": {
+      "value": "All"
+    },
+    "policyVersion": {
+      "value": "1.0.0"
+    },
+    "enforcementMode": {
+      "value": "Default"
+    },
+    "assignedBy": {
+      "value": "Bicep Deployment"
+    },
+    "excludedScopes": {
+      "value": []
+    }
+  }
+}
